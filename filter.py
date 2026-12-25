@@ -9,7 +9,7 @@ def filter_by_deadline(tenders, date_from, date_to):
     for t in tenders:
         if t["frist"] >= date_from and t["frist"] <= date_to:
             results.append(t)
-    return results
+    return sorted(results, key=lambda t: t["frist"])
 
 if __name__ == "__main__":
     tenders = load_tenders("data/tenders.csv")
