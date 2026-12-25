@@ -1,7 +1,7 @@
 from openai import OpenAI
 from search import search
 from datetime import date, timedelta
-from filter import load_tenders, filter_by_deadline
+from filters import load_tenders, filter_by_deadline
 
 MODEL = "gpt-5.4-mini"
 client = OpenAI()

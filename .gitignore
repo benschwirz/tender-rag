@@ -1,3 +1,4 @@
 # Originaldateien enthalten Kontaktdaten von Personen, nicht veroeffentlichen
 data/xml/
 .env
+__pycache__/
