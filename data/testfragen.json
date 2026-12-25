@@ -1,0 +1,72 @@
+[
+  {
+    "frage": "Wie stark zählt der Preis bei der BAHN-BKK?",
+    "art": "direkt",
+    "tender_id": "896022-2026",
+    "thema": "Zuschlagskriterien",
+    "antwort": "50 %"
+  },
+  {
+    "frage": "Wie hoch muss die Cyberversicherung bei den Stadtwerken Kleve sein?",
+    "art": "direkt",
+    "tender_id": "902855-2026",
+    "thema": "Eignungskriterien",
+    "antwort": "mindestens 2,0 Mio. EUR für Vermögensschäden"
+  },
+  {
+    "frage": "Welches Zertifikat müssen Bewerber beim Verkehrsverbund Berlin-Brandenburg haben?",
+    "art": "direkt",
+    "tender_id": "896245-2026",
+    "thema": "Eignungskriterien",
+    "antwort": "ISO/IEC 27001 oder ISO 27001 auf Basis IT-Grundschutz"
+  },
+  {
+    "frage": "Wie viel Prozent macht der Preis bei der Pflegekammer NRW aus?",
+    "art": "direkt",
+    "tender_id": "902376-2026",
+    "thema": "Zuschlagskriterien",
+    "antwort": "60 %"
+  },
+  {
+    "frage": "Welchen Jahresumsatz verlangt die Hochschule Aalen?",
+    "art": "direkt",
+    "tender_id": "894485-2026",
+    "thema": "Eignungskriterien",
+    "antwort": "durchschnittlich mindestens 5 Mio. EUR netto in den letzten drei Geschäftsjahren"
+  },
+  {
+    "frage": "Wer will Müllabfuhr und Schneeräumen mit einer Software besser planen?",
+    "art": "umschrieben",
+    "tender_id": "897742-2026",
+    "thema": null,
+    "antwort": "Stadt Gladbeck"
+  },
+  {
+    "frage": "Wer möchte die Arbeit im Wald und die Holzernte digital steuern?",
+    "art": "umschrieben",
+    "tender_id": "897731-2026",
+    "thema": null,
+    "antwort": "Bayerische Staatsforsten"
+  },
+  {
+    "frage": "Wer braucht ein Tool für Cookie-Banner auf Webseiten?",
+    "art": "umschrieben",
+    "tender_id": "902496-2026",
+    "thema": null,
+    "antwort": "DB Systel GmbH"
+  },
+  {
+    "frage": "Wer sucht einen Caterer für die Betriebskantine?",
+    "art": "ohne_antwort",
+    "tender_id": null,
+    "thema": null,
+    "antwort": null
+  },
+  {
+    "frage": "Welche Stadt möchte Elektroautos für ihre Mitarbeiter leasen?",
+    "art": "ohne_antwort",
+    "tender_id": null,
+    "thema": null,
+    "antwort": null
+  }
+]
