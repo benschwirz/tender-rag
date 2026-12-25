@@ -117,7 +117,3 @@ Das ist ein erster Ausgangswert. Acht Fragen sind noch zu wenig für eine belast
 - [ ] Mehr Testfragen, auch für Router und Antworten
 - [ ] Reranking testen und mit dem Ausgangswert vergleichen
 - [ ] Online-Demo
-
-## Hinweis zu KI
-
-Dieses Projekt ist mit Unterstützung von Claude (Anthropic) entstanden, unter anderem bei der Datenaufbereitung, den ersten Testfragen, dem Code und dieser README.
